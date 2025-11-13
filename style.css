@@ -1,0 +1,65 @@
+body{
+    background-color: #007bff;
+}
+form {   
+  width: 300px;
+
+  padding: 15px;
+  margin-bottom: 30px;
+  border: 15px solid #ffffff;
+  text-align: center;
+  border-radius: 5px;
+  box-sizing: border-box; /* שומר על גודל אחיד */
+  font-size: 16px;
+  margin:0auto;
+  font-style: italic;
+  background-color: #dad8d8;
+
+}
+label {
+  display: block; /* כל תווית בשורה נפרדת */
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #333;
+}
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+  box-sizing: border-box; /* שומר על גודל אחיד */
+  font-size: 16px;
+}
+input:focus, textarea:focus {
+  border-color: #007bff;
+  outline: none; /* הסרת המסגרת הכחולה */
+  box-shadow: 0 0 5px #007bff;
+}
+button {
+  background-color: #007bff;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+input[type="submit"] {
+  background-color: #007bff;
+  
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+input[type="submit"]:hover {
+  background-color: #0056b3;
+}
+
